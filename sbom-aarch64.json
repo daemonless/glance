@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14T01:39:20Z",
+  "generated": "2026-12-16T12:04:38Z",
   "image": "glance",
   "tags": {
     "latest-aarch64": {
       "app_version": "v0.8.8",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:36:41Z",
+      "generated": "2026-12-16T12:01:35Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -404,9 +404,9 @@
       }
     },
     "pkg-aarch64": {
-      "app_version": "0.8.6_3",
+      "app_version": "0.8.6_4",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:36:45Z",
+      "generated": "2026-12-16T12:01:39Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -653,7 +653,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -667,7 +667,7 @@
               "GPLv3"
             ],
             "name": "glance",
-            "version": "0.8.6_3"
+            "version": "0.8.6_4"
           },
           {
             "licenses": [
@@ -787,7 +787,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           }
         ],
         "java": [],
@@ -814,7 +814,7 @@
     "pkg-latest-aarch64": {
       "app_version": "0.8.8_1",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:36:50Z",
+      "generated": "2026-12-16T12:01:44Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
