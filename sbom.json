@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T19:40:05Z",
+  "generated": "2026-12-29T21:19:53Z",
   "image": "glance",
   "tags": {
     "latest-amd64": {
@@ -803,9 +803,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "0.8.8_2",
+      "app_version": "0.8.9",
       "arch": "amd64",
-      "generated": "2026-12-25T19:38:10Z",
+      "generated": "2026-12-29T21:19:22Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1059,7 +1059,7 @@
               "GPLv3"
             ],
             "name": "glance",
-            "version": "0.8.8_2"
+            "version": "0.8.9"
           },
           {
             "licenses": [
@@ -1080,21 +1080,26 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           }
         ],
         "go": [
           {
             "name": "github.com/andybalholm/brotli",
             "purl": "",
-            "version": "v1.2.3"
+            "version": "v1.2.7"
+          },
+          {
+            "name": "github.com/andybalholm/cascadia",
+            "purl": "",
+            "version": "v1.3.5"
           },
           {
             "name": "github.com/fsnotify/fsnotify",
@@ -1109,7 +1114,7 @@
           {
             "name": "github.com/klauspost/compress",
             "purl": "",
-            "version": "v1.20.0"
+            "version": "v1.20.2"
           },
           {
             "name": "github.com/mmcdole/gofeed",
@@ -1193,14 +1198,14 @@
       "summary": {
         "dotnet": 0,
         "freebsd": 40,
-        "go": 18,
+        "go": 19,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 58
+        "total": 59
       }
     }
   }
