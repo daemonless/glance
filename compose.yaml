@@ -3,7 +3,7 @@ name: glance
 x-daemonless:
   title: "Glance"
   icon: ":material-view-dashboard:"
-  category: "Utilities"
+  category: "Monitoring"
   description: "Fast, lightweight self-hosted dashboard that puts all your feeds and widgets in one place, configured through a single YAML file."
   upstream_url: "https://github.com/glanceapp/glance"
   web_url: "https://github.com/glanceapp/glance/blob/main/docs/configuration.md"
